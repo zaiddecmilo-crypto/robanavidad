@@ -1,0 +1,37 @@
+
+name: Compilar Robanavidad 1.20.1
+
+on:
+  workflow_dispatch:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar proyecto
+        uses: actions/checkout@v6
+
+      - name: Instalar Java 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Instalar Gradle 8.8
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: '8.8'
+
+      - name: Compilar mod
+        run: gradle build
+
+      - name: Publicar archivo JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: Robanavidad-Forge-1.20.1
+          path: build/libs/*.jar
+          if-no-files-found: error

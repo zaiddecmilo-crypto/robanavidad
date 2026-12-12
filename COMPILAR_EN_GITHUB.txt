@@ -1,0 +1,18 @@
+COMPILAR EN LA WEB CON GITHUB ACTIONS
+
+Este proyecto incluye un flujo de GitHub Actions que compila el mod en la nube.
+
+PASOS:
+1. Extrae este ZIP en tu PC.
+2. En GitHub, crea un repositorio nuevo.
+3. Sube al repositorio TODO lo que está dentro de la carpeta robanavidad_exe (incluida la carpeta oculta .github). No subas la carpeta externa robanavidad_exe como una subcarpeta: build.gradle y settings.gradle deben quedar en la raíz del repositorio.
+4. Abre la pestaña Actions del repositorio.
+5. Selecciona "Compilar Robanavidad 1.20.1" y pulsa "Run workflow" (si no comenzó automáticamente al subir los archivos).
+6. Abre la ejecución cuando termine. Si aparece verde / Success, baja el artefacto "Robanavidad-Forge-1.20.1".
+7. Extrae el ZIP del artefacto. Dentro estará el archivo .jar para poner en la carpeta mods.
+
+IMPORTANTE:
+- Esto compila el código; no convierte un EXE en mod.
+- El proyecto está configurado para Minecraft 1.20.1, Forge y Java 17.
+- GeckoLib 4.4.9 está declarada como dependencia del proyecto y también debe estar instalada en la carpeta mods del juego.
+- Si la compilación falla, abre el registro de la ejecución y revisa el primer error real. No uses páginas aleatorias que prometen convertir cualquier ZIP en JAR.

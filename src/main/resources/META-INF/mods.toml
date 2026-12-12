@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="robanavidad_exe"
+version="1.0.0"
+displayName="Robanavidad.exe"
+authors="XMC Studio"
+displayURL="https://xmcstudio.net"
+description='''
+Mod de terror navideño de XMC Studio.
+Página oficial de descarga: xmcstudio.net
+'''
+
+[[dependencies.robanavidad_exe]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.robanavidad_exe]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.robanavidad_exe]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4,)"
+ordering="AFTER"
+side="BOTH"
